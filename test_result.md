@@ -156,11 +156,14 @@ backend:
     file: "/app/backend/server.py"
     stuck_count: 0
     priority: "medium"
-    needs_retesting: true
+    needs_retesting: false
     status_history:
       - working: true
         agent: "main"
         comment: "Implemented static Indonesian holidays list for 2025, returns weekend and holiday information"
+      - working: true
+        agent: "testing"
+        comment: "✅ COMPREHENSIVE TESTING PASSED: GET /api/holidays returns complete Indonesian holidays for 2025 including Tahun Baru, Kemerdekaan RI, Hari Pancasila, and other national holidays. Proper JSON structure with date, summary, and is_holiday fields."
 
 frontend:
   - task: "Welcome Screen with Simple Name Input"
